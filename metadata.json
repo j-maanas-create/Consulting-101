@@ -1,0 +1,8 @@
+
+{
+  "name": "Consulting 101",
+  "description": "A high-level strategic consultancy platform that diagnoses complex problems and maps them to effective mental models and frameworks, featuring AI-powered visual editing and advanced chat reasoning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
